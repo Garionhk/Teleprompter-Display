@@ -1,0 +1,19 @@
+# Rust build output
+/target/
+
+# Finished programs (rebuild with build-mac.sh / build-windows.sh)
+/Teleprompter.app/
+/Teleprompter.exe
+*.pdb
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# Personal tool settings
+.claude/settings.local.json

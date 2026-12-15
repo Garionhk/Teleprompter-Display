@@ -1,0 +1,16 @@
+1
+00:00:01,000 --> 00:00:03,500
+Good evening, and <i>welcome</i> to the show.
+
+2
+00:00:04,000 --> 00:00:07,000
+Tonight we are talking about small habits
+that make a big difference.
+
+3
+00:00:07,500 --> 00:00:09,000
+{\an8}Let's get started.
+
+4
+00:00:10,000 --> 00:00:12,000
+Thank you for watching, and good night.
